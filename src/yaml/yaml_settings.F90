@@ -1,3 +1,10 @@
+! -----------------------------------------------------------------------------
+! This file is part of Fortran-YAML: a lightweight YAML parser written in
+! object-oriented Fortran.
+!
+! Official repository: https://github.com/BoldingBruggeman/fortran-yaml
+! -----------------------------------------------------------------------------
+
 module yaml_settings
 
    use iso_fortran_env, only: error_unit
@@ -1917,3 +1924,9 @@ contains
    end subroutine
 
 end module yaml_settings
+
+!------------------------------------------------------------------------------
+! SPDX-FileCopyrightText: 2013-2026 Bolding & Bruggeman ApS
+! SPDX-FileCopyrightText: 2027 Bruggeman Marine Models Ltd
+! SPDX-License-Identifier: EUPL-1.2
+!------------------------------------------------------------------------------
