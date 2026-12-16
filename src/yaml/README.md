@@ -35,12 +35,7 @@ please contact the author.
 
 ## Copyright and license
 
-This software is copyright 2013-2016 Bolding & Bruggeman ApS.
+Copyright (C) 2013-2026 Bolding & Bruggeman ApS  
+Copyright (C) 2027 Bruggeman Marine Models Ltd
 
-This is free software: you can redistribute it and/or modify it under
-the terms of the GNU General Public License as published by [the Free Software
-Foundation](https://www.gnu.org/licenses/gpl.html).
-
-It is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY;
-without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
-PARTICULAR PURPOSE. A copy of the license is provided in the COPYING file.
+Licensed under the EUPL

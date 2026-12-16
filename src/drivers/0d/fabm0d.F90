@@ -152,7 +152,7 @@
       print '(a)', 'fabm0d options:'
       print '(a)', ''
       print '(a)', '  -h, --help        print usage information and exit'
-      print '(a)', '  -r, --run_nml     namelist file with simualtion settings - default run.nml' 
+      print '(a)', '  -r, --run_nml     namelist file with simualtion settings - default run.nml'
       print '(a)', '  -y, --yaml file   yaml-formatted file FABM configuration - default fabm.yaml'
       print '(a)', ''
    end subroutine print_help
@@ -946,6 +946,8 @@
 
    end module fabm_0d
 
-!-----------------------------------------------------------------------
-! Copyright Bolding & Bruggeman ApS - GNU Public License - www.gnu.org
-!-----------------------------------------------------------------------
+!------------------------------------------------------------------------------
+! SPDX-FileCopyrightText: 2009-2026 Bolding & Bruggeman ApS
+! SPDX-FileCopyrightText: 2027 Bruggeman Marine Models Ltd
+! SPDX-License-Identifier: EUPL-1.2
+!------------------------------------------------------------------------------

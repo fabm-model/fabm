@@ -838,7 +838,7 @@ contains
 
 #ifdef _HAS_MASK_
                if (_IS_UNMASKED_(model%p%domain%mask_hz _INDEX_HORIZONTAL_LOCATION_)) then
-#endif   
+#endif
 
                   sources_interior_(_PREARG_LOCATION_ :) = sources_interior_(_PREARG_LOCATION_ :) &
 #ifdef _HORIZONTAL_IS_VECTORIZED_
@@ -1227,6 +1227,8 @@ contains
 
 end module fabm_c
 
-!-----------------------------------------------------------------------
-! Copyright Bolding & Bruggeman ApS - Public License - www.gnu.org
-!-----------------------------------------------------------------------
+!------------------------------------------------------------------------------
+! SPDX-FileCopyrightText: 2009-2026 Bolding & Bruggeman ApS
+! SPDX-FileCopyrightText: 2027 Bruggeman Marine Models Ltd
+! SPDX-License-Identifier: EUPL-1.2
+!------------------------------------------------------------------------------

@@ -3,15 +3,6 @@
 ! object-oriented Fortran.
 !
 ! Official repository: https://github.com/BoldingBruggeman/fortran-yaml
-!
-! Copyright 2013-2016 Bolding & Bruggeman ApS.
-!
-! This is free software: you can redistribute it and/or modify it under
-! the terms of the GNU General Public License as published by the Free Software
-! Foundation (https://www.gnu.org/licenses/gpl.html). It is distributed in the
-! hope that it will be useful, but WITHOUT ANY WARRANTY; without even the
-! implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
-! A copy of the license is provided in the COPYING file.
 ! -----------------------------------------------------------------------------
 
 program test_yaml
@@ -39,3 +30,9 @@ program test_yaml
    deallocate(root)
 
 end program
+
+!------------------------------------------------------------------------------
+! SPDX-FileCopyrightText: 2013-2026 Bolding & Bruggeman ApS
+! SPDX-FileCopyrightText: 2027 Bruggeman Marine Models Ltd
+! SPDX-License-Identifier: EUPL-1.2
+!------------------------------------------------------------------------------
